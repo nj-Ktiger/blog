@@ -1,5 +1,5 @@
 {
-  "status": "pending",
+  "status": "published",
   "created_at": 1795923745.1835554,
   "last_update_id": 0,
   "candidates": [
@@ -33,5 +33,9 @@
       "ko_title": "공간에 스며드는 디자인, 손잡이까지 숨긴 제습기 콘셉트 ‘DEYE’",
       "ko_summary": "DEYE는 사용하지 않을 때 손잡이와 공기 배출구를 본체 안으로 매립하여 깔끔한 인테리어를 유지하는 제습기 콘셉트 디자인입니다. 후면에는 전원 코드를 깔끔하게 감을 수 있는 수납공간을 갖췄으며, 불필요한 장식은 배제하고 일체감 있는 수조 설계를 적용한 것이 특징입니다."
     }
-  ]
+  ],
+  "selected_choice": 3,
+  "published_at": 1795969404.7534714,
+  "published_file": "_posts/2026-11-30-deye-hidden-handle-dehumidifier-concept.md",
+  "published_url": "https://nj-ktiger.github.io/blog/posts/deye-hidden-handle-dehumidifier-concept/"
 }
