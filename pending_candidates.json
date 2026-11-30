@@ -1,5 +1,5 @@
 {
-  "status": "pending",
+  "status": "published",
   "created_at": 1796011834.569323,
   "last_update_id": 0,
   "candidates": [
@@ -33,5 +33,9 @@
       "ko_title": "좁은 책상을 넓게 쓰는 마법, 공간 효율을 극대화하는 테크 기기 10선",
       "ko_summary": "이 기사는 접이식 마우스와 다기능 USB-C 허브 등 좁은 작업 환경을 효율적으로 개선해 주는 10가지 혁신적인 테크 솔루션을 소개합니다. 책상 위 공간을 차지하지 않도록 모니터 뒷면이나 벽면을 활용하거나, 여러 기능을 하나로 합쳐 불필요한 장비를 줄이는 아이디어 제품들을 다룹니다."
     }
-  ]
+  ],
+  "selected_choice": 2,
+  "published_at": 1796049504.5629,
+  "published_file": "_posts/2026-11-30-nintendo-switch-2-mario-kart-world-bundle.md",
+  "published_url": "https://nj-ktiger.github.io/blog/posts/nintendo-switch-2-mario-kart-world-bundle/"
 }
