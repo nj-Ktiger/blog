@@ -1,5 +1,5 @@
 {
-  "status": "pending",
+  "status": "published",
   "created_at": 1796335553.1442366,
   "last_update_id": 0,
   "candidates": [
@@ -33,5 +33,9 @@
       "ko_title": "디자이너의 꿈이 현실로, ‘사이버펑크 2077’ 속 매혹적인 슈퍼카 ‘후유츠키 에지러너’ 출시",
       "ko_summary": "디자이너 라덱 스테판이 직접 제작한 컨셉카 ‘후유츠키 에지러너’가 PC 모드를 통해 사이버펑크 2077의 나이트 시티를 누빌 수 있는 운전 가능한 차량으로 구현되었습니다. 페라리 F40을 연상시키는 날렵한 디자인에 해커를 위한 모바일 네트워크 장비라는 독특한 설정을 더해 시각적 개성과 매력을 극대화했습니다."
     }
-  ]
+  ],
+  "selected_choice": 2,
+  "published_at": 1796379178.6583815,
+  "published_file": "_posts/2026-12-04-transformers-tf56-open-ear-earbuds.md",
+  "published_url": "https://nj-ktiger.github.io/blog/posts/transformers-tf56-open-ear-earbuds/"
 }
