@@ -410,7 +410,7 @@ tags: [노마드기어, 스마트가젯, {item['source'].replace(' ', '')}]
 
 
 def send_telegram_message(text: str, reply_markup: dict | None = None) -> dict:
-    """텔레그램 메시지를 전송합니다 (인라인 버튼 지원)."""
+    """텔레그램 메시지를 전송합니다 (인라인 버튼 및 일시적 네트워크 오류 재시도 지원)."""
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
     if len(text) > 4000:
         text = text[:3950] + "\n...(생략)"
@@ -423,11 +423,24 @@ def send_telegram_message(text: str, reply_markup: dict | None = None) -> dict:
     if reply_markup:
         payload["reply_markup"] = reply_markup
 
-    resp = requests.post(url, json=payload, timeout=15)
-    if not resp.ok:
-        print(f"[에러] 텔레그램 전송 실패: {resp.status_code} - {resp.text}")
-        resp.raise_for_status()
-    return resp.json()
+    last_err = None
+    for attempt in range(3):
+        try:
+            resp = requests.post(url, json=payload, timeout=15)
+            if resp.ok:
+                return resp.json()
+            if resp.status_code < 500:
+                print(f"[에러] 텔레그램 전송 실패: {resp.status_code} - {resp.text}")
+                resp.raise_for_status()
+            last_err = RuntimeError(f"HTTP {resp.status_code}: {resp.text}")
+        except requests.RequestException as e:
+            last_err = e
+        if attempt < 2:
+            wait_sec = 3 * (attempt + 1)
+            print(f"[알림] 텔레그램 전송 일시 오류({last_err}), {wait_sec}초 후 재시도...")
+            time.sleep(wait_sec)
+
+    raise RuntimeError(f"텔레그램 메시지 전송 실패: {last_err}")
 
 
 def get_latest_update_id() -> int:
