@@ -1,5 +1,5 @@
 {
-  "status": "pending",
+  "status": "published",
   "created_at": 1797244850.1126459,
   "last_update_id": 0,
   "candidates": [
@@ -33,5 +33,9 @@
       "ko_title": "노트북의 생산성과 태블릿의 휴대성을 동시에, HP ElitePad G2i",
       "ko_summary": "HP ElitePad G2i는 탈부착 가능한 폴리오 키보드를 통해 노트북처럼 사용하다가 필요할 때 태블릿만 간편하게 분리하여 휴대할 수 있는 13인치 윈도우 기기입니다. 얇고 가벼운 본체와 함께 펜 수납 및 충전이 가능한 키보드 스탠드, 선명한 OLED 터치스크린을 지원하여 업무 환경에 최적화된 사용 경험을 제공합니다."
     }
-  ]
+  ],
+  "selected_choice": 2,
+  "published_at": 1797253166.3034918,
+  "published_file": "_posts/2026-12-14-lego-marvel-skyline-67006.md",
+  "published_url": "https://nj-ktiger.github.io/blog/posts/lego-marvel-skyline-67006/"
 }
