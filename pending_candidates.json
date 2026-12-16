@@ -1,5 +1,5 @@
 {
-  "status": "pending",
+  "status": "published",
   "created_at": 1797353052.0855856,
   "last_update_id": 0,
   "candidates": [
@@ -33,5 +33,9 @@
       "ko_title": "추억의 폴리포켓이 초소형 커스텀 컴퓨터로 변신했다",
       "ko_summary": "폴리포켓 장난감 케이스 내부에 라즈베리 파이 4와 HDMI 디스플레이를 탑재하여 실제 작동 가능한 사이버덱으로 재탄생시켰습니다. 곡선을 따라 배치된 30개의 기계식 스위치와 꽃 모양 트랙볼을 적용해 장난감의 외형은 유지하면서도 실용적인 입력 환경을 구현했습니다."
     }
-  ]
+  ],
+  "selected_choice": 2,
+  "published_at": 1797396772.0391476,
+  "published_file": "_posts/2026-12-16-canon-eos-r5-mark-ii-review.md",
+  "published_url": "https://nj-ktiger.github.io/blog/posts/canon-eos-r5-mark-ii-review/"
 }
