@@ -1,5 +1,5 @@
 {
-  "status": "pending",
+  "status": "published",
   "created_at": 1797415893.94023,
   "last_update_id": 0,
   "candidates": [
@@ -33,5 +33,9 @@
       "ko_title": "열쇠고리에 쏙, 800만 화소에 6가지 렌즈까지 담은 초소형 'LIT' 디지털 카메라",
       "ko_summary": "80년대 레트로 감성을 담은 초소형 디지털 카메라 'LIT'은 8MP 사진과 1080p 영상 촬영, 회전형 디스플레이를 지원합니다. 69달러의 합리적인 가격에 6가지 탈착식 렌즈와 필터를 장착할 수 있어 언제 어디서나 개성 있는 촬영이 가능합니다."
     }
-  ]
+  ],
+  "selected_choice": 3,
+  "published_at": 1797436277.6280358,
+  "published_file": "_posts/2026-12-17-lit-keychain-digital-camera.md",
+  "published_url": "https://nj-ktiger.github.io/blog/posts/lit-keychain-digital-camera/"
 }
