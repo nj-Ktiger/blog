@@ -1,5 +1,5 @@
 {
-  "status": "pending",
+  "status": "published",
   "created_at": 1797818388.0237205,
   "last_update_id": 0,
   "candidates": [
@@ -33,5 +33,9 @@
       "ko_title": "달에 착륙한 버즈 올드린, 헬멧 속 놀라운 반전 디테일을 품다",
       "ko_summary": "팬 빌더 ‘nvs’가 레고 아이디어로 선보인 이 작품은 약 2,090개의 브릭으로 아폴로 11호의 역사적인 순간을 37.5cm 높이로 정교하게 재현했습니다. 특히 투명한 헬멧 바이저 안쪽에 닐 암스트롱과 착륙선의 모습을 축소 모델로 구현해, 마치 실제 사진 속 반사 장면을 보는 듯한 착시 효과를 더한 것이 핵심입니다."
     }
-  ]
+  ],
+  "selected_choice": 1,
+  "published_at": 1797829429.663042,
+  "published_file": "_posts/2026-12-21-samsung-tv-xbox-cloud-gaming-gta-vi.md",
+  "published_url": "https://nj-ktiger.github.io/blog/posts/samsung-tv-xbox-cloud-gaming-gta-vi/"
 }
